@@ -3,7 +3,7 @@
 ### Let's get started
 
 - [Quick Start](https://github.com/lezhkin11/mvvm-wizard/wiki/Quick-Start)
-- [Basic Navigation](https://github.com/lezhkin11/mvvm-wizard/wiki/Basic-Navigation)
+- [Navigation [Basic]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BBasic%5D)
 - [Navigation [Pass Data between Steps]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BPass-Data%5D)
 - [Jump to Step](https://github.com/lezhkin11/mvvm-wizard/wiki/Jump-to-Step)
 - [Abort Navigation](https://github.com/lezhkin11/mvvm-wizard/wiki/Abort-Navigation)
