@@ -16,7 +16,7 @@ WizardSettings.Instance.ViewResolver = viewType => unityContainer.Resolve(viewTy
 ### Create Wizard Control
 xmlns:controls="clr-namespace:MvvmWizard.Controls;assembly=MvvmWizard"
 
-```csharp
+```xml
 <controls:Wizard FinishCommand="{Binding CloseCommand}">
     <controls:WizardStep ViewType="{x:Type simple:WelcomeView}" BackButtonVisibility="Collapsed" />
     <controls:WizardStep ViewType="{x:Type simple:RegistrationView}" />
