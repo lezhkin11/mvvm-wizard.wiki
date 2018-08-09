@@ -6,6 +6,6 @@
 - [Navigation [Basic]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BBasic%5D)
 - [Navigation [Pass Data between Steps]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BPass-Data%5D)
 - [Navigation [Jump to Step]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BJump%5D)
-- [Abort Navigation](https://github.com/lezhkin11/mvvm-wizard/wiki/Abort-Navigation)
+- [Navigation [Abort]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BAbort%5D)
 - [Navigate from Code](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigate-from-Code)
 - [Transition Animation](https://github.com/lezhkin11/mvvm-wizard/wiki/Transition-Animation)
