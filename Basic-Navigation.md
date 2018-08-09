@@ -1,6 +1,6 @@
-### Inherit from _StepViewModelBase_
+### Inherit from `StepViewModelBase`
 
-#### Moving from Step (*OnTransitedFrom*)
+#### Moving from Step `OnTransitedFrom`
 ```csharp
 public class RegistrationViewModel : StepViewModelBase
 {
@@ -24,7 +24,7 @@ public class RegistrationViewModel : StepViewModelBase
 }
 ```
 
-#### Moving to Step (*OnTransitedTo*)
+#### Moving to Step `OnTransitedTo`
 ```csharp
 public class RegistrationSummaryViewModel : StepViewModelBase
 {
