@@ -1,5 +1,5 @@
 ### Disable Animation
-Use *IsTransitionAnimationEnabled* property
+Use `IsTransitionAnimationEnabled` property
 ```xml
 <controls:Wizard IsTransitionAnimationEnabled="False">
     <controls:WizardStep ViewType="{x:Type simple:WelcomeView}" BackButtonVisibility="Collapsed" />
