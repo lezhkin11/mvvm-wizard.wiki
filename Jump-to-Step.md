@@ -14,7 +14,7 @@ public override Task OnTransitedFrom(TransitionContext transitionContext)
 <controls:Wizard>
     <controls:WizardStep x:Name="FirstStep"  ViewType="{x:Type simple:WelcomeView}"  />
     <controls:WizardStep x:Name="SecondStep" ViewType="{x:Type simple:RegistrationView}" />
-    <controls:WizardStep x:Name="ThirdStep"  ViewType="{x:Type simple:RegistrationSummaryView}"  />
+    <controls:WizardStep x:Name="ThirdStep"  ViewType="{x:Type simple:RegistrationSummaryView}" />
 </controls:Wizard>
 ```
 
