@@ -4,7 +4,7 @@
 
 - [Quick Start](https://github.com/lezhkin11/mvvm-wizard/wiki/Quick-Start)
 - [Basic Navigation](https://github.com/lezhkin11/mvvm-wizard/wiki/Basic-Navigation)
-- [Navigation [Pass Data between Steps]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-Pass-Data)
+- [Navigation [Pass Data between Steps]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BPass-Data%5D)
 - [Jump to Step](https://github.com/lezhkin11/mvvm-wizard/wiki/Jump-to-Step)
 - [Abort Navigation](https://github.com/lezhkin11/mvvm-wizard/wiki/Abort-Navigation)
 - [Navigate from Code](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigate-from-Code)
