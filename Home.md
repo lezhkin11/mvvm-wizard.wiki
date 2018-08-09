@@ -12,4 +12,4 @@
 
 - [Transition Animation](https://github.com/lezhkin11/mvvm-wizard/wiki/Transition-Animation)
 
-- [MahApps.Metro Style](https://github.com/lezhkin11/mvvm-wizard/wiki/Style)
+- [Style [MahApps.Metro]](https://github.com/lezhkin11/mvvm-wizard/wiki/Style-%5BMahApps.Metro%5D)
