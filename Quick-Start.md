@@ -24,3 +24,22 @@ WizardSettings.Instance.ViewResolver = viewType => unityContainer.Resolve(viewTy
 </controls:Wizard>
 ```
 Each view will be created on **first** navigation.
+
+### Direct Content for WizardStep
+Alternatively, you could set content directly to the step. <br /> 
+If you don't use `ViewType`,
+then you don't need to configure `WizardSettings.Instance.ViewResolver` (usual WPF behaviour).
+
+```xml
+<controls:Wizard FinishCommand="{Binding CloseCommand}">
+
+    <!--<controls:WizardStep ViewType="{x:Type simple:WelcomeView}" BackButtonVisibility="Collapsed" />-->
+
+     <controls:WizardStep BackButtonVisibility="Collapsed">
+         <simple:WelcomeView />
+     </controls:WizardStep>
+
+    <controls:WizardStep ViewType="{x:Type simple:RegistrationView}" />
+    <controls:WizardStep ViewType="{x:Type simple:RegistrationSummaryView}" ForwardButtonTitle="Finish" />
+</controls:Wizard>
+``` 
