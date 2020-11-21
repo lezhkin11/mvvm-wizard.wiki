@@ -49,7 +49,7 @@ Take latest original template from **_MvvmWizard -> Themes -> WizardStep_** and 
 </ResourceDictionary>
 ```
 
-Override it for you wizard
+Override it for your wizard
 
 ```xml
     <Grid>
