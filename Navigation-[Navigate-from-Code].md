@@ -10,7 +10,7 @@ public class RegistrationViewModel : StepViewModelBase
         this.TransitionController.PreviousStepCommand.Execute();
         this.TransitionController.SkipStepCommand.Execute();
         this.TransitionController.FinishCommand.Execute(); 
-       // this.TransitionController.FinishCommand.Execute(YOUR_OBJECT); 
+        // this.TransitionController.FinishCommand.Execute(YOUR_OBJECT); 
    }
 
    ...
