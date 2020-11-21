@@ -10,6 +10,8 @@
 - [Navigation [Abort]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BAbort%5D)
 - [Navigation [Navigate from Code]](https://github.com/lezhkin11/mvvm-wizard/wiki/Navigation-%5BNavigate-from-Code%5D)
 
+- [Pass data to/from Wizard](https://github.com/lezhkin11/mvvm-wizard/wiki/Pass-Data-to-from-Wizard)
+
 - [Transition Animation](https://github.com/lezhkin11/mvvm-wizard/wiki/Transition-Animation)
 
 - [Style [MahApps.Metro]](https://github.com/lezhkin11/mvvm-wizard/wiki/Style-%5BMahApps.Metro%5D)
