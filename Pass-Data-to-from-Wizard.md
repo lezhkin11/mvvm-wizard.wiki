@@ -5,14 +5,12 @@
 ```
 
 ```csharp
-    public partial class SimpleDemoDialog
+    public partial class ViewModel
     {
-        public SimpleDemoDialog()
+        public ViewModel()
         {
             this.SharedContext = new Dictionary<string, object>();
             this.SharedContext["In"] = 88;
-
-            this.InitializeComponent();
         }
 
         public Dictionary<string, object> SharedContext { get; }
