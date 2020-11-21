@@ -15,4 +15,4 @@
 - [Transition Animation](https://github.com/lezhkin11/mvvm-wizard/wiki/Transition-Animation)
 
 - [Style [MahApps.Metro]](https://github.com/lezhkin11/mvvm-wizard/wiki/Style-%5BMahApps.Metro%5D)
-- [Style[Custom Summary Item Template]](https://github.com/lezhkin11/mvvm-wizard/wiki/Custom-Template-for-Summary-Item)
+- [Style [Custom Summary Item Template]](https://github.com/lezhkin11/mvvm-wizard/wiki/Custom-Template-for-Summary-Item)
