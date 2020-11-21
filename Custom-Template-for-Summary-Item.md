@@ -70,4 +70,4 @@ Override it for you wizard
     </Grid>
 ```
 
-### You can find sample code in **WizardDemo -> Views -> Simple -> SimpleDemoDialog.xaml** (Uncomment resources section)
+### You can find sample code in _WizardDemo -> Views -> Simple -> SimpleDemoDialog.xaml_ (Uncomment resources section)
