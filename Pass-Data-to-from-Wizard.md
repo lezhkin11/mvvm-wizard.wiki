@@ -1,5 +1,7 @@
 ```xml
 <controls:Wizard SharedContext="{Binding SharedContext}">
+...
+</controls:Wizard>
 ```
 
 ```csharp
