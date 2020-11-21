@@ -17,7 +17,7 @@
     }
 ```
 
-### Finish command return [Shared Context] as well
+### Finish command returns [Shared Context] as well
 
 ```xml
 <controls:Wizard FinishCommand="{Binding CloseCommand}">
