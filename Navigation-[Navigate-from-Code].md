@@ -6,10 +6,11 @@ public class RegistrationViewModel : StepViewModelBase
 
     public void NavigationFromCode()
     {
-        this.TransitionController.NextStepCommand.Execute(null);
-        this.TransitionController.PreviousStepCommand.Execute(null);
-        this.TransitionController.SkipStepCommand.Execute(null);
-        this.TransitionController.FinishCommand.Execute(null);
+        this.TransitionController.NextStepCommand.Execute();
+        this.TransitionController.PreviousStepCommand.Execute();
+        this.TransitionController.SkipStepCommand.Execute();
+        this.TransitionController.FinishCommand.Execute(); 
+       // this.TransitionController.FinishCommand.Execute(YOUR_OBJECT); 
    }
 
    ...
