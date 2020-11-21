@@ -12,16 +12,16 @@ public override Task OnTransitedFrom(TransitionContext transitionContext)
 ### Get Index of the Step
 ```xml
 <controls:Wizard>
-    <controls:WizardStep x:Name="FirstStep"  ViewType="{x:Type simple:WelcomeView}"  />
-    <controls:WizardStep x:Name="SecondStep" ViewType="{x:Type simple:RegistrationView}" />
-    <controls:WizardStep x:Name="ThirdStep"  ViewType="{x:Type simple:RegistrationSummaryView}" />
+    <controls:WizardStep x:Name="WelcomeStep"  ViewType="{x:Type simple:WelcomeView}"  />
+    <controls:WizardStep x:Name="RegistrationStep" ViewType="{x:Type simple:RegistrationView}" />
+    <controls:WizardStep x:Name="SummaryStep"  ViewType="{x:Type simple:RegistrationSummaryView}" />
 </controls:Wizard>
 ```
 
 ```csharp
 public override Task OnTransitedFrom(TransitionContext transitionContext)
 {
-    int index = transitionContext.StepIndices.First(x => x.Value == "ThirdStep").Key;
+    int index = transitionContext.StepIndices.First(x => x.Value == "SummaryStep").Key;
     transitionContext.TransitToStep = index;
 
     return base.OnTransitedFrom(transitionContext);
