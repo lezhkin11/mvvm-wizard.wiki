@@ -16,3 +16,27 @@
         public Dictionary<string, object> SharedContext { get; }
     }
 ```
+
+### Finish command return [Shared Context] as well
+
+```xml
+<controls:Wizard FinishCommand="{Binding CloseCommand}">
+...
+</controls:Wizard>
+```
+
+```csharp
+    public partial class ViewModel
+    {
+        public ViewModel()
+        {
+            this.CloseCommand = new SimpleGenericCommand<Dictionary<string, object>>(CloseWizard);
+        }
+
+        private void CloseWizard(Dictionary<string, object> sharedContext)
+        {
+            this.Close();
+        }
+
+        public ICommand CloseCommand { get; }
+```
