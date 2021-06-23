@@ -2,7 +2,7 @@
 
 Bind `IsEnabled` of the Next Button to your viewmodel's property.
 
-`UnderlyingDataContext` - is a ViewModel of `RegistrationView`
+`UnderlyingDataContext` - is a ViewModel of the `RegistrationView`
 
 So, create property `MyIsEnabled` in your ViewModel (`RegistrationViewModel`) and bind it like this
 
