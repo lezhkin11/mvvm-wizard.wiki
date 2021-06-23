@@ -12,6 +12,7 @@
 
 - [Pass data to/from Wizard](https://github.com/lezhkin11/mvvm-wizard/wiki/Pass-Data-to-from-Wizard)
 
+- [Enable/Disable Transition Buttons](https://github.com/lezhkin11/mvvm-wizard/wiki/Bind-ViewModel-to-WizardStep-Control)
 - [Transition Animation](https://github.com/lezhkin11/mvvm-wizard/wiki/Transition-Animation)
 
 - [Style [MahApps.Metro]](https://github.com/lezhkin11/mvvm-wizard/wiki/Style-%5BMahApps.Metro%5D)
